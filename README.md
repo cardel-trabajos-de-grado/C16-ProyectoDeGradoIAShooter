@@ -11,6 +11,7 @@ Videojuego de disparos en Unity con un compañero controlado por inteligencia ar
 | Año | 2021 (la portada del documento dice 2020) |
 | Repositorios del trabajo | [C16-ProyectoDeGradoIAShooter](https://github.com/cardel-trabajos-de-grado/C16-ProyectoDeGradoIAShooter): proyecto de Unity |
 | Repositorio original | [Lr0212/ProyectoDeGradoIAShooter](https://github.com/Lr0212/ProyectoDeGradoIAShooter) |
+| Página del trabajo | https://cardel.github.io/trabajos/c16.html |
 
 ## De qué trata
 
